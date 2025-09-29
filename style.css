@@ -1,0 +1,51 @@
+/* style.css */
+:root {
+  --bg: #f7f3ff;
+  --accent: #ff007f;
+  --text: #222;
+}
+
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", "Comic Neue", cursive, Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: var(--accent);
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+a {
+  color: var(--accent);
+  font-weight: bold;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
